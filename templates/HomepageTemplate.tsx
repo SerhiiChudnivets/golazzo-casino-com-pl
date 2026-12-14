@@ -252,7 +252,7 @@ const styles = `
 
   .container { max-width: 1200px; margin: 0 auto; padding: 0 1rem; }
 
-  header {
+  .site-header {
     position: sticky; top: 0; z-index: 50;
     background: var(--secondary); backdrop-filter: blur(12px);
   }
@@ -331,8 +331,8 @@ const styles = `
   }
   .submenu a:hover { background: var(--accent); color: var(--primary); }
 
-  footer .nav-content { padding: 1rem 0; font-size: 0.875rem; }
-  footer .nav-link { font-size: 0.875rem; }
+  .site-footer .nav-content { padding: 1rem 0; font-size: 0.875rem; }
+  .site-footer .nav-link { font-size: 0.875rem; }
 
   .breadcrumbs-section {
     background: var(--background);
@@ -561,7 +561,7 @@ const styles = `
   .faq-toggle-icon svg { transition: transform 0.3s ease; }
   .faq-toggle-icon.open { transform: rotate(180deg); }
 
-  footer {
+  .site-footer {
     background: var(--secondary); border-top: 1px solid var(--border); padding: 2rem 0 7rem 0;
   }
 
@@ -660,11 +660,11 @@ const styles = `
 
   @media (max-width: 768px) {
     html, body { overflow-x: hidden; }
-    header {
+    .site-header {
       position: fixed; top: 0; left: 0; right: 0;
       backdrop-filter: none; z-index: 6000;
     }
-    header + * { margin-top: 150px; }
+    .site-header + * { margin-top: 150px; }
     .header-content {
       position: relative; flex-direction: column; justify-content: center;
       gap: 0.75rem; padding: 1rem 3.25rem 1rem;
@@ -1045,7 +1045,7 @@ export default function HomepageTemplate({ page, site }: { page: PageData; site:
       <style dangerouslySetInnerHTML={{ __html: styles }} />
 
       <div>
-        <header>
+        <header className="site-header">
           <div className="container">
             <div className="header-content">
               <div className="logo">
@@ -1316,7 +1316,7 @@ export default function HomepageTemplate({ page, site }: { page: PageData; site:
 
         </main>
 
-        <footer>
+        <footer className="site-footer">
           <div className="container">
             <div className="footer-content">
               <div className="footer-top">

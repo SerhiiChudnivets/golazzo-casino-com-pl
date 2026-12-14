@@ -237,7 +237,7 @@ const styles = `
   }
 
   /* Header Styles */
-  header {
+  .site-header {
     position: sticky;
     top: 0;
     z-index: 50;
@@ -407,12 +407,12 @@ const styles = `
     color: var(--primary);
   }
 
-  footer .nav-content {
+  .site-footer .nav-content {
     padding: 1rem 0;
     font-size: 0.875rem;
   }
 
-  footer .nav-link {
+  .site-footer .nav-link {
     font-size: 0.875rem;
   }
 
@@ -913,7 +913,7 @@ const styles = `
 
 
   /* Footer */
-  footer {
+  .site-footer {
     background: var(--secondary);
     border-top: 1px solid var(--border);
     padding: 2rem 0 7rem 0;
@@ -1138,7 +1138,7 @@ const styles = `
       overflow-x: hidden;
     }
 
-    header {
+    .site-header {
       position: fixed;
       top: 0;
       left: 0;
@@ -1147,7 +1147,7 @@ const styles = `
       z-index: 6000;
     }
 
-    header + * {
+    .site-header + * {
       margin-top: 150px;
     }
 
@@ -1596,7 +1596,7 @@ export default function TupchiyTemplate({ logoSize = null }: { logoSize?: ImageS
 
       <div>
         {/* Header */}
-        <header>
+        <header className="site-header">
           <div className="container">
             <div className="header-content">
               <div className="logo">
@@ -1947,7 +1947,7 @@ export default function TupchiyTemplate({ logoSize = null }: { logoSize?: ImageS
         </main>
 
         {/* Footer */}
-        <footer>
+        <footer className="site-footer">
           <div className="container">
             <div className="footer-content">
               <div className="footer-top">
